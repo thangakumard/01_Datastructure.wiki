@@ -1,3 +1,9 @@
+
+### Widening Casting(Implicit)
+      byte => short => int => long => float => double
+### Narrowing Casting(Explicitly done)
+     double => float => long => int => shot => byte
+
 # **Java Convert String to int examples**
 
 ## Integer.parseInt(String)
